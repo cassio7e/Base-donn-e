@@ -99,15 +99,24 @@ def lancer_processus(choice, db):
 main()
 
 
+#fin_de_manche
+#       si equipe est en vie 
+#               monstre_en_vie est mort 
+#               on fait le drop_item
+#               mettre l'item  aux items_dispo
+#               autre manches
+#               appele choix_items pour que le perso choisisse 
+#       sinon la partie est finis 
 
 
-#drop item
-#       quand chaque monstre_en_vie meurt 
-#               un item de la drop raking est drop au hazard 
-#               recuperer et la mettre dans la liste des items dispo
-#       return 
-#       un personnage choix_items pour la prochaine manche
-#       debut manche 2....
+#drop_item
+#       appele de la fonction drop_ranking pour obtenir item
+#       si item      
+#               recuperer et la mettre dans la liste des items_dispo
+#               mettre un message pour dire c'est quoi 
+#       sinon 
+#               afficher message rien
+#       return items_dispo
 #  
 #               
 #def drop_ranking 
