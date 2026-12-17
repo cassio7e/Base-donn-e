@@ -103,28 +103,40 @@ main()
 
 #drop item
 #       quand chaque monstre_en_vie meurt 
-#               un item de la liste items est drop au hazard 
+#               un item de la drop raking est drop au hazard 
 #               recuperer et la mettre dans la liste des items dispo
 #       return 
-#       le personnage choix_items pour la prochaine manche
+#       un personnage choix_items pour la prochaine manche
 #       debut manche 2....
 #  
 #               
-#items
+#drop raking 
 #       import de rare de mongodb = rare
 #       import de ordinaire de mongodb = ordinaire
-#       si on utilise item_dipo
-#               alors on a 15% de chance d'avoir rare 
-#       sinon ordinaire
+#       si on un random.random qui va etre inferieur a 0.15
+#               alors le choix random sera rare 
+#       sinon ce sera un ordinaire
+#       sinon rien  
+#       
+#               
 
 #               
 #def choix_items
 #       pour chaque heros choisit
-#               si plus d'items disponible 
-#                       alors afficher un messamge comme quoi il y a rien  
+#               si  0 item_dispo
+#                       alors afficher un message comme quoi il y a rien  
 #               sinon 
 #                       choisir parmis les items dispo un objet
 #                               quand je bouge de place mon chois je vois les statique de chaque items 
 #                       enlever l'objet choisi de la liste des items disponible 
 #                       associer l'item au perso      
 #       return 
+
+#attaque_items
+#       LE heros a 2 choix attaquer ou pas 
+#               si attaque alors 
+#                       alors regarder si il y a un item dans inventaire
+#                               uiliser l'item pour attaquer 
+#                       sinon faire un mess comme quoi peut pas et break
+#               sinon ne pas attaquer avec l'item 
+#               
