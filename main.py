@@ -110,13 +110,18 @@ main()
 #       debut manche 2....
 #  
 #               
-#drop raking 
+#def drop_ranking 
 #       import de rare de mongodb = rare
 #       import de ordinaire de mongodb = ordinaire
 #       si on un random.random qui va etre inferieur a 0.15
-#               alors le choix random sera rare 
-#       sinon ce sera un ordinaire
-#       sinon rien  
+#               si la liste des items n'est pas vide
+#                       alors le choix random sera rare 
+#               sinon rien 
+#       sinon si le nombre est inferieur a 0.65
+#               si la liste n'est pas vide 
+#                       alors le choix renadom sera ordinaire
+#               sinon rien 
+#       sinon rien 
 #       
 #               
 
