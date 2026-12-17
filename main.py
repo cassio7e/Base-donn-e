@@ -136,15 +136,20 @@ main()
 
 #               
 #def choix_items
-#       pour chaque heros choisit
+#       pour chaque heros vivant de l'equipe
 #               si  0 item_dispo
 #                       alors afficher un message comme quoi il y a rien  
-#               sinon 
-#                       choisir parmis les items dispo un objet
-#                               quand je bouge de place mon chois je vois les statique de chaque items 
-#                       enlever l'objet choisi de la liste des items disponible 
-#                       associer l'item au perso      
-#       return 
+#               sinon affiche le menu avec le choix des items
+#                       affiche les stats des items 
+#                       quand le joueur va deplacer son choix dans le menu
+#                               affiche les stats de l'item 
+#                       proposer "ne rein faire"
+#                       si joueur choisit un item 
+#                               retir de la liste des items dispo
+#                               associer l'item avec le heros
+#                       sinon ne rien donner au hero 
+#       return
+#                       
 
 #attaque_items
 #       LE heros a 2 choix attaquer ou pas 
