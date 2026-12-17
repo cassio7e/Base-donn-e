@@ -97,3 +97,34 @@ def lancer_processus(choice, db):
 
 
 main()
+
+
+
+
+#drop item
+#       quand chaque monstre_en_vie meurt 
+#               un item de la liste items est drop au hazard 
+#               recuperer et la mettre dans la liste des items dispo
+#       return 
+#       le personnage choix_items pour la prochaine manche
+#       debut manche 2....
+#  
+#               
+#items
+#       import de rare de mongodb = rare
+#       import de ordinaire de mongodb = ordinaire
+#       si on utilise item_dipo
+#               alors on a 15% de chance d'avoir rare 
+#       sinon ordinaire
+
+#               
+#def choix_items
+#       pour chaque heros choisit
+#               si plus d'items disponible 
+#                       alors afficher un messamge comme quoi il y a rien  
+#               sinon 
+#                       choisir parmis les items dispo un objet
+#                               quand je bouge de place mon chois je vois les statique de chaque items 
+#                       enlever l'objet choisi de la liste des items disponible 
+#                       associer l'item au perso      
+#       return 
