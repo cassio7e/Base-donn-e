@@ -124,7 +124,8 @@ def est_equipe_en_vie(equipe):
 
 def selectionner_monstre_aleatoire(monstres):
 	import random
-	return random.choice(monstres)
+	print(monstres)
+	return random.choice(monstres).copy()
 
 def recuperer_membres_en_vie(equipe):
 	membres_en_vie = []

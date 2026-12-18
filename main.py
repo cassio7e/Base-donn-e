@@ -150,10 +150,25 @@ main()
 #                       sinon ne rien donner au hero 
 #       return
 #                       
+#               
+#
+#
+#
+
 
 #attaque_items
-#       LE heros a 2 choix attaquer ou pas 
-#               si attaque alors 
+#       appele le menu_tour pour demander de choisir entre 
+#               Attaquer
+#               Passer son tour 
+#       on recupere le choix du joueur 
+#       si le joueur il passe sont tour 
+#               afficher un message comme quoi il passe son tour 
+#               terminer le tour pour le heros et passer a un autre 
+#       sinon 
+#               si le heros n'a 0 item 
+#                       on affiche qu'il n'a aucun item donc il peut r faire 
+#                       on termine le tour ou on fait une attaque "normale"
+#
 #                       alors regarder si il y a un item dans inventaire
 #                               uiliser l'item pour attaquer 
 #                       sinon faire un mess comme quoi peut pas et break
