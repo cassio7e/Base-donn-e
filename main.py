@@ -158,10 +158,7 @@ main()
 
 #attaque_items
 #       appele le menu_tour pour demander de choisir entre 
-#               Attaquer
-#               Passer son tour 
-#       on recupere le choix du joueur 
-#       si le joueur il passe sont tour 
+#       si le choix passe sont tour 
 #               afficher un message comme quoi il passe son tour 
 #               terminer le tour pour le heros et passer a un autre 
 #       sinon 
@@ -178,4 +175,11 @@ main()
 #                       sinon
 #                               attaquer normalement     
 #
-#                     
+
+#class menu_tour
+#       afficher les choix que peut faire le heros
+#               Attaque normale
+#               Utliser l'item
+#       recupere le choix valide du joueur
+#       return 
+#
