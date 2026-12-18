@@ -168,9 +168,14 @@ main()
 #               si le heros n'a 0 item 
 #                       on affiche qu'il n'a aucun item donc il peut r faire 
 #                       on termine le tour ou on fait une attaque "normale"
+#               sinon  
+#                       on appelle les choix de menu_tour
+#                               Attaquer normalement
+#                               Utiliser un item
+#                       recupere le choix du joueur 
+#                       si le joueur choisit "utiliser un item"
+#                               utiliser l'item pour attaquer
+#                       sinon
+#                               attaquer normalement     
 #
-#                       alors regarder si il y a un item dans inventaire
-#                               uiliser l'item pour attaquer 
-#                       sinon faire un mess comme quoi peut pas et break
-#               sinon ne pas attaquer avec l'item 
-#               
+#                     
