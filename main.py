@@ -183,3 +183,11 @@ main()
 #       recupere le choix valide du joueur
 #       return 
 #
+#class menu_item
+#       afficher choix 
+#               Attaque normale
+#               Utiliser l'item
+#       return le choix 
+#       si joueur utilise l'item 
+#               return l'utilisation 
+#       sinon return l'attaque 
