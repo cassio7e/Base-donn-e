@@ -133,7 +133,7 @@ main()
 #       sinon rien 
 #       
 #               
-
+#
 #               
 #def choix_items
 #       pour chaque heros vivant de l'equipe
