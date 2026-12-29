@@ -117,6 +117,22 @@ main()
 #	return le nombre de vagues atteintes 
 
 #lancer_vague 
+#	tant que le monstre est vivant et que au moins 1 hero de l'equipe est en vie 
+#		appeler tour_combat 
+#	si au moins un heros est vivant 
+#		return True 
+#	sinon return false 
+
+#tour_combat 
+#	recup la liste des heros vivants 
+#	pour chaque heros vivant 
+#		si le monstre est encore en vie 
+#			appele attaque_items
+#	si le monstre est encore vivant 
+#		recup la liste des heros vivants 
+# 		choisir un heros vivant au hasard
+# 		faire attaquer le monstre contre le heros 
+# 	afficher les evenements du tour  	
 
 
 #fin_de_manche
