@@ -99,6 +99,26 @@ def lancer_processus(choice, db):
 main()
 
 
+
+
+#lancer_combat 
+#	on recupere la liste monstres
+#	creer une liste vide des items dispo 
+#	pour la premiere vague 
+#	tant que au moins 1 hero de l'equipe en est vie 
+#		prend un monstre au hazard 
+#		lancer_vague avec l'equipe et les monstres
+#		si l'equipe a gagne la vague
+#			drop_item
+#			si une prochaine vague est prevu 
+#				choix_items
+#				nouvelle vague 
+#		sinon tu terminer le combat
+#	return le nombre de vagues atteintes 
+
+#lancer_vague 
+
+
 #fin_de_manche
 #       si equipe est en vie 
 #               monstre_en_vie est mort 
@@ -191,3 +211,5 @@ main()
 #       si joueur utilise l'item 
 #               return l'utilisation 
 #       sinon return l'attaque 
+#
+#to
