@@ -156,23 +156,25 @@ main()
 #       return items_dispo
 #  
 #               
-#def drop_ranking 
+#drop_ranking 
 #       import de rare de mongodb = rare
 #       import de ordinaire de mongodb = ordinaire
 #       si on un random.random qui va etre inferieur a 0.15
 #               si la liste des items n'est pas vide
-#                       alors le choix random sera rare 
-#               sinon rien 
+#                       alors le choix random sera rare
+# 						return l'item 
+#               sinon return rien 
 #       sinon si le nombre est inferieur a 0.65
 #               si la liste n'est pas vide 
 #                       alors le choix renadom sera ordinaire
-#               sinon rien 
-#       sinon rien 
+#						return l'item
+#               sinon return rien 
+#       sinon return rien 
 #       
 #               
 #
 #               
-#def choix_items
+#choix_items
 #       pour chaque heros vivant de l'equipe
 #               si  0 item_dispo
 #                       alors afficher un message comme quoi il y a rien  
@@ -194,39 +196,36 @@ main()
 
 
 #attaque_items
-#       appele le menu_tour pour demander de choisir entre 
+#		on a un heros et un monstre 
+#       appele le menu_tour pour demander de choisir 
 #       si le choix passe sont tour 
 #               afficher un message comme quoi il passe son tour 
 #               terminer le tour pour le heros et passer a un autre 
-#       sinon 
-#               si le heros n'a 0 item 
-#                       on affiche qu'il n'a aucun item donc il peut r faire 
-#                       on termine le tour ou on fait une attaque "normale"
-#               sinon  
-#                       on appelle les choix de menu_tour
-#                               Attaquer normalement
-#                               Utiliser un item
-#                       recupere le choix du joueur 
-#                       si le joueur choisit "utiliser un item"
-#                               utiliser l'item pour attaquer
-#                       sinon
-#                               attaquer normalement     
+#       sinon si le heros a choisit attaquer en mode normal 
+#				on fait une attaque noremale contre le monstre 
+#		sinon si le heros a choisit d'utiliser l'item
+# 			si le heros a 0 item
+# 				affiche un mess qui dit que on peut rien faire 
+# 				propose une attaque normale ou de rien faire 
+# 			sinon on appele Menu_Item avec les items du heros 
+# 				recupèere l'item choisi
+# 				on met les effet de l'item en action (jsp comment le dire autrement)
+# 				    
 #
 
 #class menu_tour
 #       afficher les choix que peut faire le heros
 #               Attaque normale
 #               Utliser l'item
+#				Passer son tour 
 #       recupere le choix valide du joueur
 #       return 
 #
 #class menu_item
-#       afficher choix 
-#               Attaque normale
-#               Utiliser l'item
-#       return le choix 
-#       si joueur utilise l'item 
-#               return l'utilisation 
-#       sinon return l'attaque 
-#
-#to
+#       avoir la liste d'items 
+#		on affiche les items valide(dispo) et les stats
+# 			quand le joueur deplacer la selection les stats changent 
+# 		afficher "je passe" pour ne rien faire
+# 		return le choix valide 
+# 		return l'item choisi ou "je passe" 
+
